@@ -1,0 +1,12 @@
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.dbt/
+logs/
+target/
+dbt_packages/
+COMMANDS.md

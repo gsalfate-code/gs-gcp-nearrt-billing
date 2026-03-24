@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: gs-nearrt-billing-490105
+    schema: bronze
+    tables:
+      - name: cdr_raw
+        description: "Raw CDR records ingested by the simulator — 3GPP nomenclature, all fields nullable, partitioned by record_opening_time"
